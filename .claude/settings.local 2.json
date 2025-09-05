@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:ondo.finance)",
+      "Bash(npx create-next-app:*)"
+    ],
+    "deny": []
+  }
+}
